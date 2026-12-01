@@ -10,7 +10,7 @@ os.environ.setdefault("JARVIS_PROVIDER", "offline")
 os.environ.setdefault("JARVIS_TTS", "false")
 
 from jarvis import actions, brain  # noqa: E402
-from jarvis.actions import SafetyGate, is_forbidden  # noqa: E402
+from jarvis.actions import SafetyGate, is_forbidden  # noqa: E402 
 from jarvis.brain import RuleParser  # noqa: E402
 
 
