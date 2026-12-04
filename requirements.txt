@@ -10,7 +10,7 @@ PyAudio>=0.2.14          # Windows: pip install pipwin && pipwin install pyaudio
                          # macOS:   brew install portaudio && pip install pyaudio
                          # Linux:   sudo apt install portaudio19-dev && pip install pyaudio
 
-# Richer "system status" (CPU / RAM / battery)
+# Richer "system status" (CPU / RAM / battery) 
 psutil>=5.9
 
 # Silent screenshots on Windows/macOS (otherwise Jarvis opens the OS snipping tool)
