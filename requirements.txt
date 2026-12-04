@@ -2,7 +2,7 @@
 # The packages below are optional extras:
 
 # Voice output (offline TTS)
-pyttsx3>=2.90
+pyttsx3>=2.90 
 
 # Voice input (free Google web recognizer, no key) — needs a microphone
 SpeechRecognition>=3.10
